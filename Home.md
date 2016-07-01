@@ -6,7 +6,6 @@ Please feel free to suggest modifications or new features and to point out bugs.
 
 **Immediate goals**:
 * correct map swiping issues
-* correct the dateTime stamp on pictures
 * create sorting options on the listView of artworks
 
 **Upcoming changes**:
@@ -15,7 +14,6 @@ Please feel free to suggest modifications or new features and to point out bugs.
 Code:
 * faster update when data set is changed
 * change DB system in order to save user data
-* randomize the artwork of the day
 * fix min SDK issues
 * map: remove trail of personal locations and clariy use (ClickListener)
 * sharing & social networks
